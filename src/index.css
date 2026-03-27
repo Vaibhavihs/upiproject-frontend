@@ -1,0 +1,34 @@
+/* GLOBAL FULL-SCREEN BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('/src/assets/bg.jpg');
+  background-size: cover;         /* fill screen */
+  background-position: center;    /* centered */
+  background-repeat: no-repeat;
+  background-attachment: fixed;   /* parallax effect */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Dark overlay for readability */
+#root::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);   /* adjust transparency */
+  z-index: -1;
+}
+
+/* Makes all content fit better in the middle */
+.page-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertically centers content */
+}
